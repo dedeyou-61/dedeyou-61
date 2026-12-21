@@ -25,35 +25,29 @@
 
 ## 🛠️ 기술 스택
 
-**IDE · 개발 도구**<br>![VS Code](./assets/stack/vs-code.svg) ![Codex](./assets/stack/codex.svg) ![Antigravity](./assets/stack/antigravity.svg) ![Git](./assets/stack/git.svg) ![GitHub](./assets/stack/github.svg)
-
-**언어 · 웹 표준**<br>![TypeScript](./assets/stack/typescript.svg) ![JavaScript](./assets/stack/javascript.svg) ![Python](./assets/stack/python.svg) ![SQL](./assets/stack/sql.svg) ![HTML5](./assets/stack/html5.svg) ![CSS](./assets/stack/css.svg)
-
-**프론트엔드**<br>![React](./assets/stack/react.svg) ![Next.js](./assets/stack/next-js.svg) ![Tailwind CSS](./assets/stack/tailwind-css.svg) ![Lucide](./assets/stack/lucide.svg) ![Recharts](./assets/stack/recharts.svg)
-
-**백엔드 · 데이터베이스**<br>![Node.js](./assets/stack/node-js.svg) ![FastAPI](./assets/stack/fastapi.svg) ![PostgreSQL](./assets/stack/postgresql.svg) ![Neon](./assets/stack/neon.svg) ![Streamlit](./assets/stack/streamlit.svg)
-
-**AI · 검색 · OCR**<br>![LangGraph](./assets/stack/langgraph.svg) ![LangChain](./assets/stack/langchain.svg) ![Groq](./assets/stack/groq.svg) ![gpt-oss](./assets/stack/gpt-oss.svg) ![RAG](./assets/stack/rag.svg) ![Tesseract.js](./assets/stack/tesseract-js.svg)
-
-**배포 · 테스트**<br>![Vercel](./assets/stack/vercel.svg) ![Docker](./assets/stack/docker.svg) ![GitHub Actions](./assets/stack/github-actions.svg) ![Playwright](./assets/stack/playwright.svg) ![ESLint](./assets/stack/eslint.svg)
-
-**업무 자동화 · 연동**<br>![Slack](./assets/stack/slack.svg) ![Google Drive](./assets/stack/google-drive.svg) ![Gemini](./assets/stack/gemini.svg) ![PowerShell](./assets/stack/powershell.svg)
+| 분야 | 기술 · 도구 |
+| :---: | --- |
+| **도구** | ![VS Code](./assets/stack/vs-code.svg) ![Codex](./assets/stack/codex.svg) ![Antigravity](./assets/stack/antigravity.svg) ![Orca](./assets/stack/orca.svg) |
+| **언어** | ![Python](./assets/stack/python.svg) ![TypeScript](./assets/stack/typescript.svg) ![JavaScript](./assets/stack/javascript.svg) ![SQL](./assets/stack/sql.svg) |
+| **웹** | ![React](./assets/stack/react.svg) ![Next.js](./assets/stack/next-js.svg) ![Node.js](./assets/stack/node-js.svg) ![Tailwind CSS](./assets/stack/tailwind-css.svg) ![FastAPI](./assets/stack/fastapi.svg) |
+| **AI·DB** | ![LangGraph](./assets/stack/langgraph.svg) ![LangChain](./assets/stack/langchain.svg) ![Groq](./assets/stack/groq.svg) ![PostgreSQL](./assets/stack/postgresql.svg) ![Neon](./assets/stack/neon.svg) |
+| **운영** | ![Vercel](./assets/stack/vercel.svg) ![Docker](./assets/stack/docker.svg) ![GitHub Actions](./assets/stack/github-actions.svg) ![Playwright](./assets/stack/playwright.svg) |
 
 <details>
-<summary>세부 라이브러리와 사용처 보기</summary>
+<summary>세부 기술 보기</summary>
 
 | 사용처 | 기술과 도구 |
 | --- | --- |
-| 웹 화면 | React DOM, Next.js App Router, CSS Modules, PostCSS, Pretendard |
+| 웹 화면 | HTML5, CSS, React DOM, Next.js App Router, CSS Modules, PostCSS, Lucide, Recharts, Pretendard |
 | 서버와 데이터 | Next.js Route Handlers, REST API, JSON, node-postgres (pg), Psycopg |
-| AI 상담 도우미 | LangChain Core, LangGraph, Pydantic, ChatGroq, gpt-oss-20b |
+| AI 상담 도우미 | RAG, LangChain Core, LangGraph, Pydantic, ChatGroq, gpt-oss-20b |
 | 별도 실행 환경 | FastAPI, Starlette, Uvicorn (ASGI), Docker Compose, Streamlit |
 | 공고 검색과 안내 | 사람인·고용24 Open API, Slack API |
 | 문서와 이미지 | PDF.js, Tesseract.js (한국어·영어), WebAssembly, Sharp, docx, ExcelJS, fast-xml-parser |
 | 일정과 자료 관리 | korean-lunar-calendar, Markdown, Google Drive |
 | 업무 자동화 | Codex, Dots·Gemini 취업 브리핑, PowerShell |
-| 개발과 코드 점검 | npm, TypeScript 타입 검사, ESLint, Prettier, GitHub Actions |
-| 기능 테스트 | Node.js Test Runner, Python unittest, Playwright, PGlite, PGlite Socket |
+| 개발과 코드 점검 | Git, GitHub, npm, TypeScript 타입 검사, ESLint, Prettier, GitHub Actions |
+| 기능 테스트 | Orca, Node.js Test Runner, Python unittest, Playwright, PGlite, PGlite Socket |
 
 </details>
 
